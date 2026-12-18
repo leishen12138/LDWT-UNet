@@ -6,7 +6,7 @@ from PIL import Image
 from torchvision.transforms import InterpolationMode
 from torch.utils.data import Dataset
 from torchvision import transforms
-from PI import Image
+from PIL import Image
 
 
 CLASSES = ['fish', 'sea turtle', 'sea horse', 'sea snake', 'shark', 'whale', 'dolphin']
