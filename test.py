@@ -5,7 +5,7 @@ import imageio
 import numpy as np
 import torch.nn.functional as F
 from LDWTUNet import LDWTUNet
-from datase import TestDataset
+from dataset import TestDataset
 
 
 parser = argparse.ArgumentParser()
