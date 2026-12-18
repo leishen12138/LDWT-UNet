@@ -4,4 +4,4 @@ python test.py \
 --test_image_path "<set your testing image dir here>" \
 --test_gt_path "<set your testing mask dir here>" \
 --save_path "<set your prediction results dir here>" \
---txt_root "<set your tag dir her>" \
+--txt_root "<set your tag dir here>" \
