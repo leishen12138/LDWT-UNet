@@ -1,5 +1,5 @@
 import os
-import cv
+import cv2
 import py_sod_metrics
 import argparse
 
