@@ -7,4 +7,4 @@ python train.py \
 --txt_root "<set your tag dir here>" \
 --epoch 120 \
 --lr 0.001 \
---batch_size 12
+--batch_size 1
