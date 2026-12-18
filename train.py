@@ -9,7 +9,7 @@ from torch.utils.data import DataLoader
 from torch.optim.lr_scheduler import CosineAnnealingLR
 from dataset import FullDataset
 from LDWTUNet import LDWTUNet, LearnableDWT
-import torch.nn as nn
+import torch.n as nn
 
 
 parser = argparse.ArgumentParser("SAM2-UNet")
