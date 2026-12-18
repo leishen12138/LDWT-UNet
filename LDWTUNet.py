@@ -5,7 +5,7 @@ from sam2.build_sam import build_sam2
 
 
 class UnderwaterColorCompensation(nn.Module):
-    """Physics-inspired color compensation for underwater image"""
+    """Physics-inspired color compensation for underwater images"""
 
     def __init__(self, in_channels):
         super().__init__()
